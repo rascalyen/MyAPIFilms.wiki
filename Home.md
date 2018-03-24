@@ -1,4 +1,4 @@
-This page is more like a record of my thought process. Before I say anything, it's recommended that you read these two articles.
+This wiki is more like a record of my thought process. Before I say anything, it's recommended that you read these two articles.
 
 - [Android Development Culture. The Document. #qualitymatters](https://artemzin.com/blog/android-development-culture-the-document-qualitymatters/)
 - [Guide to App Architecture](https://developer.android.com/topic/libraries/architecture/guide.html)

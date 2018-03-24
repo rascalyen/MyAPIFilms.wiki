@@ -1,5 +1,3 @@
-# Technical Decision for android development
-
 ### Favor MVVM over MVP
 Usually MVVM pattern requires less code and you can centralize the code of UI update. By writing less code you probably also write less methods (65K method count limit). Besides, observer pattern is so great.
 

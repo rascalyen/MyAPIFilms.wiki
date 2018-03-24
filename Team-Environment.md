@@ -1,5 +1,4 @@
-
-Please set up development standard as early as possible. It's gonna be a win-win for the company and the individuals. It can also speed up learning process for late comers.
+Please set up development standard as early as possible. It's gonna be a win-win for the company and the individuals. It can also speed up learning process for late comers.<br/><br/>
 
 ### Testing and TDD
 I personally don't like to work with someone who don't write test code. Unit test is the minimal requirement of testing. Having dedicated QA doesn't mean you don't need to write test. Test your own code first !
@@ -12,4 +11,3 @@ Leave everything that a computer can do for you to computers. Make sure everyone
 
 ### Pair programming and Code Reviews
 The most practical way to keep everyone on the same page.
-
